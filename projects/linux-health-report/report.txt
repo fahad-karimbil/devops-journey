@@ -1,0 +1,41 @@
+=== Linux Health Report ===
+Date: Thu Dec 31 10:49:21 IST 2026
+User: fahadk
+Folder: /home/fahadk/devops-journey/projects/linux-health-report
+
+--- uptime ---
+ 10:49:21 up 47 min,  1 user,  load average: 0.16, 0.15, 0.10
+
+ ---memmory ---
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       510Mi       6.3Gi       4.1Mi       997Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+--- Disk ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  2.3G  954G   1% /
+
+--- Listening Ports ---
+Netid State  Recv-Q Send-Q  Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0          127.0.0.54:53        0.0.0.0:*          
+udp   UNCONN 0      0       127.0.0.53%lo:53        0.0.0.0:*          
+udp   UNCONN 0      0      10.255.255.254:53        0.0.0.0:*          
+udp   UNCONN 0      0           127.0.0.1:323       0.0.0.0:*          
+udp   UNCONN 0      0               [::1]:323          [::]:*          
+tcp   LISTEN 0      4096    127.0.0.53%lo:53        0.0.0.0:*          
+tcp   LISTEN 0      1000   10.255.255.254:53        0.0.0.0:*          
+tcp   LISTEN 0      4096       127.0.0.54:53        0.0.0.0:*          
+
+--- Website Check ---
+HTTP/2 200 
+date: Thu, 31 Dec 2026 05:19:22 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+last-modified: Wed, 30 Dec 2026 18:21:43 GMT
+allow: GET, HEAD
+accept-ranges: bytes
+age: 6
+cf-cache-status: HIT
+cf-ray: a726d4330df6a9c7-SIN
+alt-svc: h3=":443"; ma=86400
+
