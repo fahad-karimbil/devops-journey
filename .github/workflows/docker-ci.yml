@@ -1,0 +1,17 @@
+name: Docker CI
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Docker image
+        run: docker build -t fahad-web:ci projects/docker-web
+      - name: Test container
+        run: |
+          docker run -d --name web -e PORT=8080 -p 8080:8080 fahad-web:ci
+          sleep 3
+          curl -f http://localhost:8080
